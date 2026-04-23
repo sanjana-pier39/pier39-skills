@@ -1,0 +1,13 @@
+{
+  "name": "pier39",
+  "description": "Cooperative negotiation playbooks for buyer-side and seller-side Claude agents. Installs the pier39-shopper and pier39-merchant skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pier39",
+    "email": "sanjana@pier39.ai"
+  },
+  "homepage": "https://github.com/sanjana-pier39/pier39-skills",
+  "repository": "https://github.com/sanjana-pier39/pier39-skills",
+  "license": "Apache-2.0",
+  "keywords": ["negotiation", "commerce", "agentic-commerce", "shopping", "merchant"]
+}
