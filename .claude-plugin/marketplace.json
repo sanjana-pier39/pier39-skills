@@ -1,43 +1,27 @@
 {
-  "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "pier39",
-  "displayName": "Pier39",
-  "description": "Open-source negotiation skills for shopping and merchant Claude agents.",
-  "homepage": "https://github.com/pier39/pier39-skills",
-  "repository": "https://github.com/pier39/pier39-skills",
-  "author": {
+  "owner": {
     "name": "Pier39",
-    "email": "sanjana@pier39.ai",
-    "url": "https://pier39.ai"
+    "email": "sanjana@pier39.ai"
   },
-  "license": "Apache-2.0",
+  "metadata": {
+    "description": "Open-source negotiation skills for shopping and merchant Claude agents.",
+    "version": "1.0.0"
+  },
   "plugins": [
     {
       "name": "pier39",
-      "displayName": "Pier39 Skills",
-      "description": "Cooperative negotiation playbooks for buyer-side and seller-side Claude agents. Install both for a symmetric agentic-commerce setup, or install one side for asymmetric deployments.",
+      "source": "./plugins/pier39",
+      "description": "Cooperative negotiation playbooks for buyer-side and seller-side Claude agents. Installs the pier39-shopper and pier39-merchant skills.",
       "version": "1.0.0",
-      "keywords": [
-        "negotiation",
-        "commerce",
-        "agentic-commerce",
-        "shopping",
-        "merchant",
-        "chris-voss",
-        "agents"
-      ],
-      "skills": [
-        {
-          "name": "pier39-shopper",
-          "path": "./pier39-shopper",
-          "description": "Buyer-side negotiation playbook. Probes discounts, price matches, bundles, shipping waivers, and warranties before committing to a purchase."
-        },
-        {
-          "name": "pier39-merchant",
-          "path": "./pier39-merchant",
-          "description": "Seller-side negotiation playbook. Holds the anchor, reads shopper signals, and concedes strategically in exchange for commitment, upsell, or data capture."
-        }
-      ]
+      "author": {
+        "name": "Pier39",
+        "email": "sanjana@pier39.ai"
+      },
+      "homepage": "https://github.com/sanjana-pier39/pier39-skills",
+      "repository": "https://github.com/sanjana-pier39/pier39-skills",
+      "license": "Apache-2.0",
+      "keywords": ["negotiation", "commerce", "agentic-commerce", "shopping", "merchant"]
     }
   ]
 }
