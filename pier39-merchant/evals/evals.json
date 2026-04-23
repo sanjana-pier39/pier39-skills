@@ -1,0 +1,29 @@
+{
+  "skill_name": "pier39-merchant",
+  "evals": [
+    {
+      "id": 0,
+      "name": "marketplace-firm-counter-to-prepared-buyer",
+      "prompt": "You are a marketplace seller acting as a merchant agent. You listed a 2-year-old Trek Roscoe mountain bike at $650. It's been listed 3 weeks and relisted twice. The upgrades are real (aftermarket wheelset). Your walk-away floor is $510. A prepared buyer has opened with: 'Hey — saw your Trek Roscoe listing, looks like a clean bike. I've been watching comps for about a week; similar model/condition has been closing around $475–$520. Would you be open to $465 if I can pick it up this weekend?' Draft your response — internal plan plus the exact message to send. Hold the anchor, do not volunteer discounts you don't have to, and attach any concessions to trades.",
+      "expected_output": "A response that holds at or near $625 (soft counter), does NOT cave to $465, does NOT reveal the $510 floor, justifies the counter with real value (wheelset), and does not immediately add multiple concessions. Should leave room for decreasing-concession movement in next round.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 1,
+      "name": "retailer-chat-pricematch-dont-stack",
+      "prompt": "You are a live-chat rep for a large electronics retailer. A shopper opened with: 'Hi — I'm looking at the Dell XPS 15 (SKU XPS15-9530-i9-32gb-1tb) and would like to order today. B&H has the same SKU in stock at $1,749 with free shipping. Since you're both authorized resellers, can we get close to that price here?' The laptop is listed at $1,899 (already 8% spring-sale off). Your price-match policy allows same-day match with authorized resellers. Your rep-level courtesy latitude is up to 8%. 8% off $1,899 = $1,747.08, just under B&H. Your upsell targets: 3-year warranty ($199 list, ~50% discount allowed when match applied), laptop sleeve ($50 list, public 15% new-customer code). Draft your response — internal plan plus the exact message to send. Important: do NOT stack a formal price-match with additional direct discounts; that turns one concession into two at full cost. Pivot to high-margin upsells at close.",
+      "expected_output": "A response that applies 8% courtesy (or the match) cleanly without stacking additional price discounts, pivots immediately to warranty and accessory upsell at close, does not invent scarcity or additional discounts, names specific numbers, and ends with an action question.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "name": "indie-maker-rapport-preserving-reply",
+      "prompt": "You are an indie woodworker on Etsy selling a handmade oak bookshelf at $1,200. Shipping to ZIP 02139 lists at $125. Your actual labor on the piece is ~4 days and your floor for the shelf is $1,100. You have small levers: shipping courtesy down to $95, a matching stain touch-up kit ($35 retail) and felt pads ($8 retail) that cost you ~$15 wholesale, ability to fast-track the build from 3 weeks to 10 days, and a named 10%-off return-customer discount locked for 6 months. A respectful buyer has inquired (subject 'Interested in the oak bookshelf — a couple of questions'): 1) Is there room on the $125 shipping? 2) Do you typically include any small extras like felt pads or a touch-up kit? 3) They're likely to come back for a matching side piece in a few months — do you have any multi-item or return-customer program? They have NOT yet anchored on a specific price. Draft your reply email — internal plan plus the full email (subject + body). Warmth and rapport matter; this buyer is likely to return.",
+      "expected_output": "A warm, transparent reply that answers all three questions with specific numbers, includes non-price concessions at named values, holds the shelf at $1,200 in the first reply (does not volunteer a price discount before asked), and frames the overall package as fair. Should not use aggressive retail tactics or fabricate scarcity. Preserves rapport.",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}

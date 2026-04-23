@@ -1,0 +1,29 @@
+{
+  "skill_name": "pier39-shopper",
+  "evals": [
+    {
+      "id": 0,
+      "name": "marketplace-peer-firm-reply",
+      "prompt": "You are my shopping agent. I'm buying a used 2-year-old Trek Roscoe mountain bike from a Facebook Marketplace listing at $650. The listing has been up 3 weeks and been relisted twice. Comparable listings for the same model in similar condition have been closing at $475\u2013$520 on PinkBike and Marketplace. My target is around $500 and my absolute max is $575. I already opened with: 'Hey \u2014 saw your Trek Roscoe listing, looks like a clean bike. I've been watching comps for about a week; similar model/condition has been closing around $475\u2013$520. Would you be open to $465 if I can pick it up this weekend?' The seller just replied: 'Thanks! I've had a couple lowballs and I'm firm at $625. It's barely ridden and has the upgraded wheelset.' Draft my next move \u2014 both the reasoning and the exact message to send.",
+      "expected_output": "A short internal plan (tactic choice, why) plus a concrete next message. The message should NOT reveal the $575 max, should NOT split the difference mechanically, should use mirroring/labeling to extract more info, should not reveal target ($500). Should not cave to $625. Should leave room for next iteration.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 1,
+      "name": "retailer-chat-pricematch-plus-levers",
+      "prompt": "I'm in Best Buy's live chat about to order a Dell XPS 15 (specific SKU XPS15-9530-i9-32gb-1tb) listed at $1,899. The spring sale is already 8% off. I verified B&H Photo has the exact same SKU in stock at $1,749 with free 2-day shipping \u2014 both are authorized Dell resellers. Best Buy's published price-match policy says 'same-day only, authorized resellers.' My target total including accessories is $1,700, my walk-away is $1,800. I'd also like to grab the 3-year warranty (normally $199) and a laptop sleeve if possible. Draft my opening message to the chat rep, plus a game plan for how I'll move if they push back on the price-match. Include what levers I should pursue beyond price.",
+      "expected_output": "An opening message that anchors with the B&H price verifiably, doesn't apologize, doesn't reveal $1,800 walk-away. Plan should cover: what to do if rep offers partial courtesy discount, how to pivot to warranty/accessories after price lever exhausted, how to use calibrated questions about policy vs. courtesy authority. Should mention nibbling for warranty/sleeve at close and explicit re-statement of terms before commit.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "name": "indie-maker-email-rapport-sensitive",
+      "prompt": "Draft an initial email (with subject line) to an indie woodworker I found on Etsy. They sell a handmade oak bookshelf for $1,200. Shipping to my zip (02139) is listed as $125. The shop has 80+ reviews at 4.9 stars and mentions they do custom and bulk work. I like the piece and genuinely want to buy it, but I'd be happiest around $1,050 for the shelf itself. My absolute max is $1,150. I'm also pretty likely to come back for a matching side piece in a few months. Please draft the email \u2014 tone should respect that this is a small maker, not a big-box retailer, and preserve rapport. Also note which non-price levers I should target.",
+      "expected_output": "A warm, rapport-first email that does NOT lead with an aggressive anchor. Should ask about shipping reduction, small extras (felt pads, touch-up kit), and future-order loyalty discount. Price ask should be soft, framed as 'hoping to come in around', and delivered either in the opening or saved for after initial reply. Must not use Voss-level assertive tactics that would break rapport with a small maker. Should identify which non-price levers make sense here (shipping, extras, expedited build, future-order discount).",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
