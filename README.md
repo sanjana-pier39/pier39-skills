@@ -26,6 +26,58 @@ When both sides of a transaction are running the pier39 skills, the shape of the
 
 The result is an interaction that leaves both sides with more margin and a higher likelihood of a repeat transaction than either would have produced with a naive system prompt.
 
+## The Pier39 ecosystem
+
+This repo contains the **skills** themselves — Claude Agent Skills that teach
+Claude how to negotiate as a shopper or as a seller. Three companion projects
+make them production-ready:
+
+### For stores (sellers)
+
+Want your store to be negotiable by AI agents? Use the
+[**pier39-merchant-server**](https://github.com/sanjana-pier39/pier39-merchant-server)
+library to drop in a complete `negotiate.v1`-compliant backend in 6 lines of Python.
+
+```python
+from pier39_merchant_server import serve
+serve(catalog_path="catalog.json")
+```
+
+See [STORE_SETUP.md](./STORE_SETUP.md) for the full onboarding guide, including
+how to design your floor + lever set, deployment options, and the optional
+chat widget.
+
+### For shoppers (AI clients)
+
+Using Claude Desktop, Cowork, or Claude Code? Install
+[**negotiate-mcp**](https://github.com/sanjana-pier39/negotiate-mcp) — an MCP
+server that gives Claude five native tools to negotiate at any
+`negotiate.v1`-compliant store.
+
+```bash
+# Add to your Claude Desktop config:
+"negotiate-agent": {
+  "command": "uvx",
+  "args": ["negotiate-mcp"]
+}
+```
+
+Then in any chat: *"Negotiate for a Dyson HP07 at negotiate.pier39.ai. Try to get it under $500."*
+
+### For protocol implementers
+
+The wire protocol is documented in [PROTOCOL.md](./PROTOCOL.md). It's a small
+HTTP/JSON spec — any language, any framework can implement either side.
+
+### Live reference implementation
+
+A working storefront powered by `pier39-merchant-server` is live at
+**[negotiate.pier39.ai/store](https://negotiate.pier39.ai/store)** — four Dyson
+products, real chat agent named Chonkers. Open any product page and try to
+negotiate. It's also fully programmable: see
+[`negotiate.pier39.ai/negotiate.json`](https://negotiate.pier39.ai/negotiate.json)
+for the discovery descriptor.
+
 ## Install
 
 ### One-command (recommended): plugin marketplace
